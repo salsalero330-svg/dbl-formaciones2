@@ -1,0 +1,5 @@
+{
+  "name": "DBL formaciones",
+  "description": "Un constructor de equipos avanzado para Dragon Ball Legends impulsado por IA. Crea formaciones optimizadas basadas en etiquetas, habilidades Z y meta actual.",
+  "requestFramePermissions": []
+}
